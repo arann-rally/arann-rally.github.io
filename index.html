@@ -4,53 +4,100 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="referrer" content="strict-origin-when-cross-origin">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;600;700&family=Plus+Jakarta+Sans:wght@500;700&display=swap" rel="stylesheet">
     <link href="style.css" rel="stylesheet">
     <title>arann-rallyのポートフォリオ</title>
   </head>
   <body>
-    <h1>arann-rally</h1>
-    <img src="2026-09-19 173654768.png" alt="arann-rally" style="width: 240px; max-width: 100%; height: auto;">
+    <header class="site-header">
+      <a class="site-title" href="#">arann-rally</a>
+      <nav class="site-nav" aria-label="ページ内ナビゲーション">
+        <a href="#about">About</a>
+        <a href="#profile">Profile</a>
+        <a href="#works">Works</a>
+        <a href="#contact">Contact</a>
+        <a href="#history">History</a>
+        <a href="#open-processing">Open Processing</a>
+      </nav>
+    </header>
 
-    <h2>About</h2>
-    <p>
-      ゲーム・アニメ好き。特にエターナルツリーが好き。<br>
-      プログラミングを頑張ってます。
-    </p>
+    <main class="container">
+      <section class="hero reveal">
+        <h1>arann-rally</h1>
+        <img class="hero-img" src="2026-09-19 173654768.png" alt="arann-rally">
+      </section>
 
-    <h3>Profile</h3>
-    <ul>
-      <li>arann-rally</li>
-      <li>Osaka</li>
-      <li>日々精進中</li>
-    </ul>
+      <section class="card reveal">
+        <h2 id="about">About</h2>
+        <p>
+          ゲーム・アニメ好き。特にエターナルツリーが好き。<br>
+          プログラミングを頑張ってます。
+        </p>
+      </section>
 
-    <h3>Works</h3>
-    <p>動画制作</p>
-    <iframe width="560" height="315" style="max-width: 100%;" src="https://www.youtube.com/embed/cwl0rNcyzSs?si=J2zSc9NeFIs8WPQd" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-    <p>Scratch作品</p>
-    <a href="https://scratch.mit.edu/projects/1390113453">サルが空から降ってくるバナナを集めるゲーム</a><br>
-    <iframe src="https://scratch.mit.edu/projects/1390113453/embed" allowtransparency="true" width="485" height="402" style="max-width: 100%;" frameborder="0" scrolling="no" allowfullscreen></iframe>
-    <ul>
+      <section class="card reveal">
+        <h3 id="profile">Profile</h3>
+        <ul>
+          <li>arann-rally</li>
+          <li>Osaka</li>
+          <li>日々精進中</li>
+        </ul>
+      </section>
 
-    <h3>Contact</h3>
-    <p>SNS</p>
-    <ul>
-      <li>
-        X (<a href="https://x.com/rally_13033" target="_blank" rel="noopener noreferrer">@rally_13033</a>)
-        <div>
-          <a class="twitter-timeline" data-width="400" data-height="400" href="https://x.com/rally_13033?ref_src=twsrc%5Etfw">Posts by rally_13033</a>
-          <script async src="https://platform.x.com/widgets.js" charset="utf-8"></script>
-        </div>
-      </li>
-    </ul>
+      <section class="card reveal">
+        <h3 id="works">Works</h3>
+        <p>動画制作</p>
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/cwl0rNcyzSs?si=J2zSc9NeFIs8WPQd" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        <p>Scratch作品</p>
+        <p><a href="https://scratch.mit.edu/projects/1390113453" target="_blank" rel="noopener noreferrer">サルが空から降ってくるバナナを集めるゲーム</a></p>
+        <iframe src="https://scratch.mit.edu/projects/1390113453/embed" allowtransparency="true" width="485" height="402" frameborder="0" scrolling="no" allowfullscreen></iframe>
+      </section>
 
-    <h3>History</h3>
-    <ul>
-      <li>2026年 ZEN大学 入学</li>
-    </ul>
-    <p style="font-size: 0.85em; opacity: 0.7; font-style: italic; letter-spacing: 0.05em;">To be continued...</p>
+      <section class="card reveal">
+        <h3 id="contact">Contact</h3>
+        <p>SNS</p>
+        <ul>
+          <li>
+            X (<a href="https://x.com/rally_13033" target="_blank" rel="noopener noreferrer">@rally_13033</a>)
+            <div>
+              <a class="twitter-timeline" data-width="400" data-height="400" href="https://x.com/rally_13033?ref_src=twsrc%5Etfw">Posts by rally_13033</a>
+              <script async src="https://platform.x.com/widgets.js" charset="utf-8"></script>
+            </div>
+          </li>
+        </ul>
+      </section>
 
-    <h3>Open Processing</h3>
-    <iframe src="https://openprocessing.org/sketch/3072324/embed/" width="400" height="400" style="max-width: 100%;"></iframe>
+      <section class="card reveal">
+        <h3 id="history">History</h3>
+        <ul>
+          <li>2026年 ZEN大学 入学</li>
+        </ul>
+        <p class="to-be-continued">To be continued...</p>
+      </section>
+
+      <section class="card reveal">
+        <h3 id="open-processing">Open Processing</h3>
+        <iframe src="https://openprocessing.org/sketch/3072324/embed/" width="400" height="400"></iframe>
+      </section>
+    </main>
+
+    <script>
+      const targets = document.querySelectorAll('.reveal');
+      if ('IntersectionObserver' in window) {
+        const observer = new IntersectionObserver((entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.05, rootMargin: '0px 0px -40px 0px' });
+        targets.forEach((el) => observer.observe(el));
+      } else {
+        targets.forEach((el) => el.classList.add('is-visible'));
+      }
+    </script>
   </body>
 </html>
